@@ -30,6 +30,14 @@
     align-items: center;
     gap: 0.55rem;
 
+    .logo-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
     .highlight {
       color: var(--warriors-gold); /* Utilisation de l'or des Warriors */
     }
