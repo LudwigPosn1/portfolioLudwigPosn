@@ -11,5 +11,5 @@ import { CommonModule } from '@angular/common';
 export class HeroComponent {
   developerName = 'Étudiant en informatique à Sup de Vinci';
   
-  skillsBadges = ['Angular', 'React', 'Python', 'C++', 'PHP'];
+  skillsBadges = ['Angular', 'React', 'Python', 'C++', 'Java'];
 }

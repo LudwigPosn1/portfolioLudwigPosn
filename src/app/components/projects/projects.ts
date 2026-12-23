@@ -21,12 +21,20 @@ export interface Project {
 export class Projects {
   projectsList: Project[] = [
     {
-      id: 'tablee-roche-aux-fees',
-      title: 'La Tablée de la Roche aux Fées',
-      description: 'Création du site web de l’association de A à Z et mise en ligne chez OVH.',
-      tags: ['HTML', 'CSS', 'PHP', 'OVH'],
+      id: 'ecopulse',
+      title: 'EcoPulse',
+      description: 'Application web d\'analyse et de projection de la qualité de vie des communes françaises à partir de données publiques.',
+      tags: ['Angular', 'Python'],
       featured: true,
-      period: '5 novembre 2025 – 21 mai 2026',
+      period: 'En développement',
+    },
+    {
+      id: 'finpulse',
+      title: 'FinPulse',
+      description: 'SaaS multi-utilisateurs de gestion budgétaire avec Open Banking, catégorisation IA anonymisée et sécurité RLS.',
+      tags: ['React', 'Python', 'Supabase', 'PWA'],
+      featured: true,
+      period: 'En développement',
     },
     {
       id: 'coachease',
@@ -35,6 +43,14 @@ export class Projects {
       tags: ['Angular', 'Supabase', 'PWA'],
       featured: true,
       period: 'En développement',
+    },
+    {
+      id: 'tablee-roche-aux-fees',
+      title: 'La Tablée de la Roche aux Fées',
+      description: 'Création du site web de l’association de A à Z et mise en ligne chez OVH.',
+      tags: ['HTML', 'CSS', 'PHP', 'OVH'],
+      featured: false,
+      period: '5 novembre 2025 – 21 mai 2026',
     },
     {
       id: 'luminaire-escamotable',
@@ -47,7 +63,7 @@ export class Projects {
       id: 'nba-content',
       title: 'Création de contenu NBA',
       description: 'Création de chaînes YouTube, TikTok et Instagram, de la conception des contenus au montage vidéo.',
-      tags: ['DaVinci Resolve 18', 'YouTube', 'TikTok', 'Instagram'],
+      tags: ['DaVinci Resolve', 'YouTube', 'TikTok', 'Instagram'],
       featured: false,
     }
   ]

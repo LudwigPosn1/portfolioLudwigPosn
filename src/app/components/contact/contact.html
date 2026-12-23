@@ -38,7 +38,7 @@
 
              <!-- Bloc Formulaire de Contact -->
             <div class="contact-form-wrapper">
-                <form (submit)="onSubmit()" class="contact-form">
+                <form (ngSubmit)="onSubmit()" class="contact-form">
                     <div class="form-group">
                         <label for="name">Nom</label>
                         <input
@@ -75,15 +75,23 @@
                         ></textarea>
                     </div>
 
-                    <button class="btn-submit" type="submit">Envoyer le message</button>
+                    <button type="submit" class="btn-submit" [disabled]="isLoading()">
+                        {{ isLoading() ? 'Envoi en cours...' : 'Envoyer le message' }}
+                    </button>
 
                     <!-- Message de confirmation -->
-                    @if (isSubmitted) {
+                    @if (isSubmitted()) {
                         <div class="success-message">
-                            Merci pour votre message ! Je vous répondrai dès que possible.
+                            ✨ Message bien envoyé ! Merci pour ton contact.
                         </div>
                     }
-                        
+
+                    <!-- Message d'erreur conditionnel -->
+                    @if (errorMessage()) {
+                        <div class="error-message" style="color: #f87171; text-align: center; font-size: 0.9rem;">
+                            ⚠️ {{ errorMessage() }}
+                        </div>
+                    }  
                 </form>
             </div>
         </div>    
